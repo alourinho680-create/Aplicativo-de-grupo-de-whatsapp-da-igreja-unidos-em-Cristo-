@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central do Grupo - Irmãos em Cristo</title>
+    <style>
+        :root {
+            --primary-color: #2e7d32; /* Verde Igreja/Bíblia */
+            --secondary-color: #128C7E; /* Verde WhatsApp */
+            --background-color: #f4f6f8;
+            --text-color: #333;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding-bottom: 30px;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 14px;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .card h2 {
+            font-size: 18px;
+            color: var(--primary-color);
+            margin-bottom: 12px;
+            border-bottom: 2px solid #e8f5e9;
+            padding-bottom: 5px;
+        }
+
+        .versiculo {
+            font-size: 15px;
+            text-align: center;
+            color: #555;
+        }
+
+        .versiculo-ref {
+            display: block;
+            margin-top: 8px;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        ul.lista-agenda {
+            list-style: none;
+        }
+
+        ul.lista-agenda li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            font-size: 14px;
+        }
+
+        ul.lista-agenda li:last-child {
+            border-bottom: none;
+        }
+
+        .btn-whatsapp {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--secondary-color);
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: background 0.3s;
+            box-shadow: 0 4px 10px rgba(18, 140, 126, 0.3);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #075E54;
+        }
+
+        .btn-whatsapp svg {
+            margin-right: 10px;
+            fill: white;
+            width: 24px;
+            height: 24px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 12px;
+            color: #888;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Irmãos em Cristo</h1>
+        <p>"Oh! Quão bom e quão suave é que os irmãos vivam em união!" - Salmo 133:1</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Card do Versículo Diário -->
+        <div class="card">
+            <h2>Palavra do Dia</h2>
+            <p class="versiculo">
+                "Não fui eu que lhe ordenei? Seja forte e corajoso! Não se apavore nem desanime, pois o Senhor, o seu Deus, estará com você por onde você andar."
+                <span class="versiculo-ref">Josué 1:9</span>
+            </p>
+        </div>
+
+        <!-- Card de Avisos e Agenda -->
+        <div class="card">
+            <h2>Agenda da Semana</h2>
+            <ul class="lista-agenda">
+                <li><strong>Terça-feira (20:00)</strong> - Culto de Oração</li>
+                <li><strong>Quinta-feira (20:00)</strong> - Estudo Bíblico</li>
+                <li><strong>Domingo (19:00)</strong> - Culto de Celebração</li>
+            </ul>
+        </div>
+
+        <!-- Card de Pedidos de Oração -->
+        <div class="card">
+            <h2>Motivos de Oração</h2>
+            <ul class="lista-agenda">
+                <li>🙏 Pela saúde dos nossos irmãos e familiares.</li>
+                <li>🙏 Pelos projetos missionários da nossa igreja.</li>
+                <li>🙏 Pelas famílias do nosso grupo de WhatsApp.</li>
+            </ul>
+        </div>
+
+        <!-- Botão de Acesso ao WhatsApp -->
+        <!-- IMPORTANTE: Substitua o LINK_DO_GRUPO abaixo pelo link real do grupo -->
+        <a href="https://chat.whatsapp.com/SEU_LINK_AQUI" target="_blank" class="btn-whatsapp">
+            <svg viewBox="0 0 24 24">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.4 0 11.973 0c3.184.001 6.177 1.242 8.426 3.496 2.249 2.254 3.487 5.25 3.486 8.435-.004 6.623-5.34 11.97-11.916 11.97-2.004-.001-3.974-.505-5.717-1.464L0 24zm6.58-3.419c1.657.982 3.23 1.454 4.847 1.456 5.48.002 9.938-4.438 9.941-9.886.002-2.639-1.022-5.12-2.885-6.986C16.62 3.299 14.137 2.272 11.5 2.272c-5.485 0-9.942 4.439-9.944 9.887-.001 1.737.461 3.431 1.339 4.931l-.995 3.633 3.737-.981zM17.15 14.5c-.31-.156-1.834-.904-2.117-1.008-.283-.103-.49-.156-.695.156-.206.312-.796.992-.975 1.199-.179.208-.359.234-.669.078-.31-.156-1.31-.483-2.496-1.542-.922-.823-1.545-1.839-1.726-2.15-.181-.312-.018-.48.137-.635.14-.139.31-.364.465-.546.155-.182.206-.312.31-.52.103-.207.051-.39-.026-.546-.077-.156-.695-1.676-.953-2.298-.25-.603-.505-.521-.695-.531-.18-.01-.387-.01-.593-.01-.206 0-.542.078-.826.39-.284.312-1.082 1.058-1.082 2.581 0 1.523 1.109 2.996 1.264 3.204.155.208 2.183 3.333 5.289 4.672.739.318 1.316.509 1.765.652.742.236 1.419.203 1.953.123.596-.089 1.834-.749 2.092-1.474.258-.724.258-1.346.18-1.473-.077-.127-.283-.207-.593-.363z"/>
+            </svg>
+            Entrar no Grupo do WhatsApp
+        </a>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Comunidade Irmãos em Cristo</p>
+    </footer>
+
+</body>
+</html>
